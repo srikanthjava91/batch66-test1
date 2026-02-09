@@ -1,0 +1,235 @@
+Batch NO : 66 main method Questions and answers : 
+
+Q) Is your class name & your file name must be same or not ..? 
+
+	Yes : it must be same -- whenever the class is public.
+	No  : Need to be same -- whenever the class is not public(means default)
+
+Q) Why we need to use public for classes or methods, what is public ..? 
+	- public is a access modifier & keyword in java 
+		"to provide the access from any other classes."
+	
+	- public classes & methods we can use or access through out the project.
+	
+	- To avoid naming conflict if use public for class we must need to keep your file name also same.
+
+Q) Can we use private or protected for classes ..? NO 
+CE : error: modifier private not allowed here
+
+Q) Can we execute the code by using private access modifier with different filename and class name? 
+	- No, Because for classes we can not use private.
+	
+Q) In one Java file can we keep multiple classes ..? 
+	- Yes !! We can write multiple java classes in one file and each and every class can contain main method also not a problem.
+	
+	- we can execute individual .class files for now.
+	
+	- But, At most only one public class should be there, if not no public class also fine.
+	
+	- if we keep multiple public classes we will get Compile time errors.
+	
+Q) Can we have duplicate classes in one java package ..? 
+		ans:No :  CE :  duplicate class: Hello 
+	
+*******************************************************
+
+
+Q1) Why S & H is Capital in Hello,String & System ..? 
+	- Java is following Naming Conventions for classes, methods and variables.
+	
+	- Naming conventions are not a rule, it's a ethics.
+	
+	- All class names are following Pascal Case : 
+		- Pascal Case : Every class starts with Capital Letter and next word also starts with Capital Letter.
+		ex: HelloWorld 
+	
+	- In our Example, 
+		- user-defined class name is Hello, 
+		- System and String Pre-defined classes.
+
+	- All variable & methods are following Camel Case 
+		- Camel Case : 
+			- Every method or variables starts with small Letter and next word will starts with Capital Letters.
+			
+			ex: getStudentInfo(){}
+			ex: String studntName;
+			ex: int studentId;
+	
+	- all keywords are the small letters.
+		Total we have 51 keywords.
+		
+	- Java is Case sensitive Programming Language. 
+			
+	
+Q2) Why println why not only print ..? 
+	- println means printing every time with next line, ln means next line.
+	
+	- print means printing every time in a same line.
+
+Q2a) What is SOP ..? 
+	- System is a class from java.lang package.
+	- out is a variable from System class which is static.
+		In Java, static data members we can call or access  with class names so we are using "System.out"
+	- out is a static variable which refer PrintStream class.
+	
+	- println() is a method from PrintStream class.
+	- IN PrintStream, there are total 10 println methods, 9 print methods, 2 printf methods.
+	
+	- Based on our requirements, we can call what we need.!
+	
+	- For Accessing variables & call methods we use dots.
+	
+	- System.out.println();
+
+Q3) Why public static void main ..? 
+	- public is a access modifier.
+	- public we can use for classes and Data members.
+	- Data members = variables + methods 
+	- if we use public means, we can access those classes & data members anywhere in a project.
+	
+	- main method will be called by the JVM, JVM is somewhere and your main method in your drive, for calling main by JVM, the method should be visible.
+	
+	- for making visibility of the main method we should make sure that main method as public.
+	------------------------------
+	
+	- static we can keep for Data members & blocks.
+	- static means, we no need to create an object for those data.
+	- Without creating an object, if we want to load any data members into memory will use static.
+	
+	- for calling main method from JVM, our method should load into the without creating an object so we should make sure to keep static for main.
+
+	--------------------------------
+	
+	- void means no return type.
+	- Whenever we don't want to return anything from method then will keep void for methods.
+	- Whereas main method will never return anything so we kept void.
+	
+	--------------------------------
+	main is the method name which is configured in JVM with String[] args only.
+	So we should not change the name of the method and not change the args alos.
+----------------------------------------------------------
+Q4) Why {},() & []..? 
+	
+----------------------------------------------------------
+Q5) Why String[] args ..? 
+Ans :To Pass command line arguments.
+
+-------------------------------------------------
+Q6) Can we replace String with any other ..? 
+No.
+
+-------------------------------------------------
+Q7) Why we use .(dot) in SOP statement ..? 
+- For Accessing variables & call methods we use dots.
+- System.out.println();
+----------------------------------------------------------
+Q8) Is Java Programming Case Sensitive ..? 
+ans: Yes 
+
+---------------------------------------------------
+Q9) Is there any chance to print without SOP ..? 
+
+Q10) Can we change [] positions ..? 
+
+Q11)Can we replace args with Somesh ..? 
+
+Q12) Why we kept "" in SOP, can we print without ""..? 
+
+Q13) can we execute without main method ..? is there any alternative for main method ..? 
+
+Q14) Why [] after String in main method Can we replace with any other brackets  ..? 
+
+Q15) Can we use printf ..? 
+
+Q16) without public and static can we write main method ..? 
+		- is it going to compile or not ..? 
+		- is it going to execute or not ..? 
+
+Q17) What happen if we remove only static in main method ..? 
+
+
+Q18) Why we write String[] args in main () ..? 
+
+
+Q19) Why we kept "" for String why not for other Data ..? 
+
+Q20) Can Write SOP inside class, instead of inside the main method ..? 
+
+Q21) if we are not using class for java programming is there any alternative for java programming ..? 
+
+Q22) Can we change the position of public static void main ..? 
+
+Q23) Can we replace int with void for a main method ..? 
+
+Q24) Execute other languages programs vs java programming ..? 
+
+Q25) Can we extend the program ..? can we write 100000 lines of code in program ..? 
+
+Q26) Why we need to use semicolon ..? 
+
+Q27) Is Java following indentation ..? 
+
+Q28) Is java support Parent and child relationships ..? can we write sub clss for thic class ..? 
+
+
+Q29) Can we keep public in-front of class..? if we keep what happen if not what happen ..? 
+
+Q30) can we keep class must be first line or can we keep any other line and what can be the first line in general programming ..? 
+
+Q31) Why we kept spaces in a program ..? 
+
+Q32) can we replace 
+		public with private
+		static with dynamic  .. ?
+		
+Q33) Why class void public main are not starts with Capital Letters ..? 
+
+Q34) If we write private in the place of public, is it accessible for execution ..? 
+
+Q35) how we can we import other class in java ..? 
+		System, String how we are accessing with out importing ..? 
+
+Q36) Can we save file name with different name ..? 
+		is it going compile and execute ..? 
+
+Q37) Can we keep class name as class void_main ..? 
+
+Q38) Can we replaces args with keyword ..? 
+
+Q39) Can we use more than one main method with same arguments or different arguments ..? 
+
+Q40) Can we save .class for your file name instead .java ..? 
+
+Q41) java WORA annaru kadha vere programming languages lo syntax same java lo raayala or change cheyyala??
+
+
+Q42) What is the entry point..? 
+
+Q43) Why should the file name match the class name in Java?
+
+Q44) python lo use chese indentation type java lo use cheyyocha?
+
+Q45) Can we use symbols or numbers in class name..? 
+
+Q46) System.out.println ni S.O.P to replace cheyyocha??
+
+Q47) sir two classes ni merge cheyyocha?
+
+Q48) Can we create multiple classes in one single java program ..? 
+
+Q49) how many methods can we created in java..? 
+
+Q50) Can the main() method throw exceptions?
+		
+Q51)can we convert bytecode to source code ..? 
+
+	
+
+		
+					
+
+
+
+
+
+
